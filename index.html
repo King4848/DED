@@ -3,6 +3,176 @@
 <head>
     <meta charset="UTF-8">
     <title>สมัครสมาชิก - ร้านขายอุปกรณ์ไอทีอย่างง่าย</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* ส่วนหัวและเมนูนำทาง */
+        header {
+            background-color: #0f172a;
+            color: #ffffff;
+            padding: 20px 16px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: #38bdf8;
+        }
+
+        nav {
+            color: #64748b;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin: 0 8px;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        header hr {
+            display: none;
+        }
+
+        /* กล่องฟอร์มสมัครสมาชิก */
+        main {
+            background-color: #ffffff;
+            width: 90%;
+            max-width: 480px;
+            margin: 40px auto;
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+            flex: 1;
+        }
+
+        main h2 {
+            font-size: 1.5rem;
+            color: #0f172a;
+            margin-bottom: 6px;
+            text-align: center;
+        }
+
+        main > p {
+            text-align: center;
+            color: #64748b;
+            font-size: 0.95rem;
+            margin-bottom: 24px;
+        }
+
+        form p {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: inline-block;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #334155;
+            font-size: 0.95rem;
+        }
+
+        /* ซ่อน <br> หลัง label เพราะตั้งค่า display block ไว้แล้ว */
+        form p br {
+            display: none;
+        }
+
+        input[type="tel"],
+        input[type="password"],
+        input[type="text"],
+        textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        /* กลุ่มปุ่มกด */
+        form p:last-child {
+            display: flex;
+            gap: 12px;
+            margin-top: 24px;
+            margin-bottom: 0;
+        }
+
+        button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        button[type="submit"] {
+            background-color: #2563eb;
+            color: #ffffff;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #1d4ed8;
+        }
+
+        button[type="reset"] {
+            background-color: #e2e8f0;
+            color: #475569;
+        }
+
+        button[type="reset"]:hover {
+            background-color: #cbd5e1;
+        }
+
+        /* ส่วนท้ายเว็บ */
+        footer {
+            text-align: center;
+            padding: 16px;
+            background-color: #e2e8f0;
+            color: #475569;
+            font-size: 0.85rem;
+            margin-top: auto;
+        }
+
+        footer hr {
+            display: none;
+        }
+    </style>
 </head>
 <body>
 
