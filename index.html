@@ -2,43 +2,57 @@
 <html lang="th">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>หน้าแรกเว็บไซต์ของฉัน</title>
+    <title>สมัครสมาชิก - ร้านขายอุปกรณ์ไอทีอย่างง่าย</title>
 </head>
-
 <body>
 
-    <!-- Navbar -->
-    <nav>
-        <a href="index.html">หน้าแรก</a>
-        <a href="about.html">เกี่ยวกับเรา</a>
-        <a href="services.html">บริการของเรา</a>
-        <a href="contact.html">ติดต่อเรา</a>
-    </nav>
+    <header>
+        <h1>ร้าน IT Simple Shop</h1>
+        <nav>
+            <a href="index.html">หน้าแรก</a> |
+            <a href="products.html">สินค้าทั้งหมด</a> |
+            <a href="register.html">สมัครสมาชิก</a>
+            <a href="contact.html">ติดต่อเรา</a> |
+        </nav>
+        <hr>
+    </header>
 
-    <hr>
+    <main>
+        <h2>สมัครสมาชิกใหม่</h2>
+        <p>กรุณากรอกข้อมูลด้านล่างเพื่อสร้างบัญชีผู้ใช้งาน</p>
 
-    <!-- เนื้อหาหน้าแรก -->
-    <h1>ยินดีต้อนรับสู่เว็บไซต์ของฉัน</h1>
+        <form action="#" method="post">
+            <p>
+                <label for="username">Username (เบอร์โทรศัพท์):</label><br>
+                <input type="tel" id="username" name="username" placeholder="เช่น 0812345678" pattern="[0-9]{10}" maxlength="10" required>
+            </p>
 
-    <p>
-        นี่คือหน้าแรกของเว็บไซต์ที่สร้างด้วยภาษา HTML อย่างง่าย
-    </p>
+            <p>
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password" minlength="6" required>
+            </p>
 
-    <p>
-        คุณสามารถคลิกเมนูด้านบนเพื่อเปลี่ยนไปยังหน้าอื่นๆ ได้เลย
-    </p>
+            <p>
+                <label for="fullname">ชื่อ-สกุล:</label><br>
+                <input type="text" id="fullname" name="fullname" required>
+            </p>
 
-    <!-- ปุ่มเลื่อนภาพ -->
-    <div class="slider">
-        <span class="arrow" onclick="alert('ภาพก่อนหน้า')">
-            ❮
-        </span>
+            <p>
+                <label for="address">ที่อยู่:</label><br>
+                <textarea id="address" name="address" rows="4" cols="40" required></textarea>
+            </p>
 
-        <span class="arrow" onclick="alert('ภาพถัดไป')">
-            ❯
-        </span>
-    </div>
+            <p>
+                <button type="submit">สมัครสมาชิก</button>
+                <button type="reset">ล้างข้อมูล</button>
+            </p>
+        </form>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 ร้าน IT Simple Shop - ตัวอย่างการเรียนรู้ HTML</p>
+    </footer>
 
 </body>
 </html>
